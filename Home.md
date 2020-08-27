@@ -1,6 +1,6 @@
-*Databases and SQL for Data Science*
+# Databases and SQL for Data Science
 
-**week 1**
+## week 1
 - A database is a repository or logically coherent collection of data with some inherent meaning
 - Typically comes with functionality for adding, modifying and querying data
 - SQL(Structured Query Language) is commonly used for accessing data in relational database
