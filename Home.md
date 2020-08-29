@@ -16,5 +16,26 @@
 - The DB service instance is the target of the connection requests from applications
 
 ### Basic SQL
+- DDL (Data Definition Languge ; Define, change, drop) vs DML (Data Manipulation Language; Read, modify) 
+- Create a Table: With Entity name and attributes ; primary key(unique), foreign key(reference to primary key of other table)
+- Create TABLE Statement : DDL statement
+>```
+> drop table COUNTRY;
+> create table COUNTRY (
+>     ID integer PRIMARY KEY NOT NULL,
+>     CCODE char(2),
+>     NAME varchar(60)
+>     PRIMARY KEY(ID)
+>     );
 
+- SELECT Statement : DML query, its output is called the Result Set
 
+> `select COLUMN1, COLUMN2, ... from TABLE1 ;`
+
+> `select ID, NAME from COUNTRY ;`
+
+> `select * from COUNTRY ;`
+
+> `select * from COUNTRY where ID < 5 ;`
+
+> `select * from COUNTRY where CCODE = 'CA'; `
